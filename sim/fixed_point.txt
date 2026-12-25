@@ -1,0 +1,5 @@
+Tables in which J does not increase strictly over the grid: 0 
+164 study sizes, scales and rules. Slope of the excess from -0.311 to 0.231
+Steepest in 10|50|continuous|best sum 
+Study types with a slope below -1 somewhere: 0. Above 1: 0
+6400 reviews with a printed J from 0.05 to 0.98, three starting values each. Largest gap to a root finder 1.8e-09, most steps 12, most from the printed value 10

@@ -1,0 +1,24 @@
+Percent, with 95% range
+                                             sensitivity                specificity
+New method, main analysis                     59.6 ( 54.0 to  65.1)    66.4 ( 62.1 to  70.7)
+  same with the t interval                    59.6 ( 47.6 to  71.5)    66.4 ( 55.7 to  77.0)
+Equal weights, no correction                  62.7 ( 51.0 to  74.4)    69.2 ( 58.9 to  79.5)
+Bivariate model, all 17                       64.7 ( 53.3 to  74.6)    70.9 ( 60.4 to  79.6)
+Bivariate model, nine preset                  65.3 ( 46.5 to  80.3)    73.2 ( 56.6 to  85.2)
+Summary curve 2010                            59.9 (   NA to    NA)    63.8 (   NA to    NA)
+1 Nearest the corner                          60.4 ( 54.8 to  66.0)    67.1 ( 62.8 to  71.5)
+2 Sensitivity at least 90%                    61.4 ( 56.3 to  66.5)    68.6 ( 64.3 to  73.0)
+3 All 17 picked                               54.2 ( 49.6 to  58.8)    62.9 ( 59.0 to  66.8)
+
+Correction in each study, points, and the chance of a sum this low under the rule
+        study sum_above_chance   se  sp chance
+ Perrone 2012            0.423  7.9 4.5 0.6668
+    Yoon 1996            0.400  5.4 6.8 0.5995
+    Fisk 1987            0.310  5.7 8.2 0.2248
+     Kim 2016            0.277  3.7 3.8 0.2032
+   Torbe 2007            0.004 11.1 4.5 0.0000
+   Asadi 2019            0.436  5.9 7.6 0.6508
+   Kayem 2017            0.222  3.1 5.0 0.0425
+  Oludag 2014            0.291 10.5 7.1 0.1488
+
+4 Studies that fail the check as preset      60.2 ( 54.6 to  65.8)    66.7 ( 62.4 to  71.0)

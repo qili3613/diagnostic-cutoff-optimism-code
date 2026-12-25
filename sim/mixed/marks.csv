@@ -1,0 +1,9 @@
+"setting","group","part","method","off","error","coverage","width","limit","met","too_wide"
+"mixed rules, known","fits","sensitivity","new",-0.1,1.96,98.25,11.09,90,TRUE,TRUE
+"mixed rules, known","fits","sensitivity","new, noise range",-0.1,1.96,94.55,7.66,90,TRUE,FALSE
+"mixed rules, known","fits","specificity","new",-0.04,1.06,100,16.67,90,TRUE,TRUE
+"mixed rules, known","fits","specificity","new, noise range",-0.04,1.06,95.7,4.31,90,TRUE,FALSE
+"mixed rules, not known","broken","sensitivity","new",-1.15,2.36,97.9,10.87,85,TRUE,FALSE
+"mixed rules, not known","broken","sensitivity","new, noise range",-1.15,2.36,91.95,8.16,85,TRUE,FALSE
+"mixed rules, not known","broken","specificity","new",-0.57,1.24,100,16.8,85,TRUE,TRUE
+"mixed rules, not known","broken","specificity","new, noise range",-0.57,1.24,90.7,4.09,85,TRUE,FALSE

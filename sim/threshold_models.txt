@@ -1,0 +1,18 @@
+
+base
+                     form        part failed  off error coverage
+            one intercept sensitivity      0 2.26  3.19     73.2
+ one intercept, one slope sensitivity    400  NaN   NaN      NaN
+      separate intercepts sensitivity    400  NaN   NaN      NaN
+            one intercept specificity      0 0.68  1.15     92.5
+ one intercept, one slope specificity    400  NaN   NaN      NaN
+      separate intercepts specificity    400  NaN   NaN      NaN
+
+five cutoffs printed
+                     form        part failed   off error coverage
+            one intercept sensitivity      0 -0.52  1.92     75.0
+ one intercept, one slope sensitivity      0 -0.52  1.93     76.0
+      separate intercepts sensitivity      0  0.91  1.99     97.5
+            one intercept specificity      0  0.19  0.91     93.0
+ one intercept, one slope specificity      0  0.24  0.92     91.8
+      separate intercepts specificity      0  0.40  0.99     89.2

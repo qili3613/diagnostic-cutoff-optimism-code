@@ -1,0 +1,5 @@
+R 4.6.1
+lme4 2.0.1
+Matrix 1.7.5
+here 1.0.2
+parallel (comes with R)

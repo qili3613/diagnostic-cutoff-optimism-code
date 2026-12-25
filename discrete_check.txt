@@ -1,0 +1,21 @@
+exactly tied  N    200 with disease 10%  excess 6.121  root N times excess 0.866  share 0.904 (limit 0.9) 
+exactly tied  N    200 with disease 40%  excess 3.741  root N times excess 0.529  share 0.601 (limit 0.6) 
+exactly tied  N   1000 with disease 10%  excess 2.732  root N times excess 0.864  share 0.900 (limit 0.9) 
+exactly tied  N   1000 with disease 40%  excess 1.674  root N times excess 0.529  share 0.601 (limit 0.6) 
+exactly tied  N  10000 with disease 10%  excess 0.865  root N times excess 0.865  share 0.900 (limit 0.9) pass
+exactly tied  N  10000 with disease 40%  excess 0.528  root N times excess 0.528  share 0.600 (limit 0.6) pass
+exactly tied  N 100000 with disease 10%  excess 0.273  root N times excess 0.864  share 0.900 (limit 0.9) pass
+exactly tied  N 100000 with disease 40%  excess 0.167  root N times excess 0.529  share 0.601 (limit 0.6) pass
+nearly tied   N    200 with disease 10%  excess 5.731  root N times excess 0.810  share 0.905 (limit 0.9) 
+nearly tied   N    200 with disease 40%  excess 3.171  root N times excess 0.448  share 0.606 (limit 0.6) 
+nearly tied   N   1000 with disease 10%  excess 2.532  root N times excess 0.801  share 0.901 (limit 0.9) 
+nearly tied   N   1000 with disease 40%  excess 1.404  root N times excess 0.444  share 0.603 (limit 0.6) 
+nearly tied   N  10000 with disease 10%  excess 0.794  root N times excess 0.794  share 0.901 (limit 0.9) pass
+nearly tied   N  10000 with disease 40%  excess 0.441  root N times excess 0.441  share 0.601 (limit 0.6) pass
+nearly tied   N 100000 with disease 10%  excess 0.251  root N times excess 0.792  share 0.900 (limit 0.9) pass
+nearly tied   N 100000 with disease 40%  excess 0.139  root N times excess 0.440  share 0.601 (limit 0.6) pass
+one clear best N   200  other cutoff 0.44455  bound 2.58659  excess 5.0026  pass
+one clear best N   500  other cutoff 0.24762  bound 2.08391  excess 2.1490  pass
+one clear best N  1000  other cutoff 0.10308  bound 1.47672  excess 0.7677  pass
+one clear best N  2000  other cutoff 0.02235  bound 0.78005  excess 0.1450  pass
+one clear best N  4000  other cutoff 0.00138  bound 0.25014  excess 0.0079  pass

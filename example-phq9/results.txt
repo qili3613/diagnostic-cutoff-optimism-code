@@ -1,0 +1,55 @@
+Step 1. Best cutoff 8 or higher, sensitivity 80.4, specificity 82.0
+
+Gaps against 8 or higher, in points, then the share of the excess at the cutoff used
+  100 people. Ours  6.80 and  0.81, printed  6.4 and  0.6, standard errors apart  1.1 and  0.7. Excess 10.63 and 0.74, share 93.5%
+  200 people. Ours  4.37 and  0.09, printed  4.9 and -0.3, standard errors apart -1.7 and  1.5. Excess 6.15 and 0.58, share 91.3%
+  500 people. Ours  2.33 and -0.21, printed  2.2 and  0.0, standard errors apart  0.6 and -1.2. Excess 3.07 and 0.33, share 90.4%
+ 1000 people. Ours  1.69 and -0.39, printed  1.8 and -0.6, standard errors apart -0.7 and  1.2. Excess 1.92 and 0.24, share 88.8%
+
+Step 3, one population
+                       method        part failed truth  off error coverage
+             New, noise range sensitivity      0 78.36 0.64  2.38    92.90
+              New, t interval sensitivity      0 78.36 0.64  2.38    94.05
+ Equal weights, no correction sensitivity      0 78.36 6.32  6.72    30.80
+              Bivariate model sensitivity      0 78.36 6.14  6.53    33.95
+           Summary curve 2010 sensitivity      0 78.36 4.64  5.24      NaN
+             New, noise range specificity      0 81.65 0.02  0.75    94.85
+              New, t interval specificity      0 81.65 0.02  0.75   100.00
+ Equal weights, no correction specificity      0 81.65 0.57  0.94    99.90
+              Bivariate model specificity      0 81.65 1.53  1.76    99.80
+           Summary curve 2010 specificity      0 81.65 3.02  3.50      NaN
+ width
+  8.71
+  9.97
+ 10.08
+  9.19
+   NaN
+  2.94
+  8.58
+  8.59
+  7.41
+   NaN
+
+Step 3, studies differ
+                       method        part failed truth  off error coverage
+             New, noise range sensitivity      0 78.05 0.66  2.43    92.70
+              New, t interval sensitivity      0 78.05 0.66  2.43    94.75
+ Equal weights, no correction sensitivity      0 78.05 6.33  6.75    38.60
+              Bivariate model sensitivity      0 78.05 6.36  6.80    38.20
+           Summary curve 2010 sensitivity      0 78.05 4.44  5.16      NaN
+             New, noise range specificity      0 81.73 0.00  0.74    95.30
+              New, t interval specificity      0 81.73 0.00  0.74   100.00
+ Equal weights, no correction specificity      0 81.73 0.54  0.91    99.95
+              Bivariate model specificity      0 81.73 1.60  1.84    99.70
+           Summary curve 2010 specificity      0 81.73 2.76  3.29      NaN
+ width
+  8.71
+ 10.80
+ 10.96
+  9.79
+   NaN
+  2.93
+  8.81
+  8.82
+  7.60
+   NaN

@@ -1,0 +1,108 @@
+                           setting        part mark   off     t noise t_width
+                              base sensitivity   90  0.01  98.5  94.7    11.6
+                              base specificity   90 -0.01 100.0  94.1    11.1
+                         5 studies sensitivity   90  0.06  97.5  94.1    24.6
+                         5 studies specificity   90 -0.01  99.7  95.7    23.8
+                        10 studies sensitivity   90 -0.01  98.6  95.4    14.7
+                        10 studies specificity   90 -0.02 100.0  95.5    14.2
+                        30 studies sensitivity   90  0.04  98.9  95.7     7.9
+                        30 studies specificity   90  0.03 100.0  95.4     7.6
+                         few cases sensitivity   90  0.05  96.1  95.9    14.3
+                         few cases specificity   90  0.00 100.0  94.9    13.6
+                     large studies sensitivity   90  0.00  99.9  94.7     7.9
+                     large studies specificity   90  0.02 100.0  94.9     7.7
+               few sick, many well sensitivity   90  0.11  96.4  94.8    13.2
+               few sick, many well specificity   90  0.00 100.0  95.1    12.4
+                  very mixed sizes sensitivity   90 -0.02  99.0  95.8    10.8
+                  very mixed sizes specificity   90 -0.01 100.0  95.2    10.3
+                         weak test sensitivity   90  0.00  99.9  95.7    16.1
+                         weak test specificity   90  0.05 100.0  95.6    15.6
+                       strong test sensitivity   90  0.07  96.6  94.8     8.3
+                       strong test specificity   90  0.03 100.0  95.1     8.0
+                         no spread sensitivity   90  0.07  97.8  94.4    10.4
+                         no spread specificity   90  0.00  99.9  94.4     9.9
+                       wide spread sensitivity   90  0.05  99.3  95.3    14.5
+                       wide spread specificity   90  0.04 100.0  95.6    14.2
+                     score 0 to 12 sensitivity   90  0.06  99.2  96.1    12.0
+                     score 0 to 12 specificity   90  0.00 100.0  94.9    11.6
+                  continuous score sensitivity   90  0.06  98.3  95.2    11.1
+                  continuous score specificity   90 -0.05  99.9  94.9    10.6
+                corner rule, known sensitivity   90  0.03  94.5  95.3     8.9
+                corner rule, known specificity   90  0.01 100.0  95.2     8.3
+       sensitivity 90% rule, known sensitivity   90  0.04  73.4  94.9     3.7
+       sensitivity 90% rule, known specificity   90 -0.03 100.0  94.6    18.2
+                       half preset sensitivity   90  0.01  99.2  95.3    12.6
+                       half preset specificity   90  0.01  99.9  95.2     8.7
+                big studies preset sensitivity   90 -0.05  98.7  94.2    12.4
+                big studies preset specificity   90  0.01  99.9  95.4     9.3
+              five cutoffs printed sensitivity   90  0.01  98.6  94.7    11.5
+              five cutoffs printed specificity   90  0.02 100.0  94.5    11.2
+ continuous, scale assumed wrongly sensitivity   85  1.92  93.5  83.6    11.1
+ continuous, scale assumed wrongly specificity   85  0.58 100.0  91.3    10.7
+                     skewed curves sensitivity   85 -0.05  98.0  95.9    10.5
+                     skewed curves specificity   85 -0.04 100.0  93.3    10.9
+          unequal spread of scores sensitivity   85  0.01  98.9  92.0    14.0
+          unequal spread of scores specificity   85 -0.04 100.0  98.1    10.4
+                         two humps sensitivity   85  0.60  99.6  93.0    15.8
+                         two humps specificity   85  0.17 100.0  97.0    12.8
+            corner rule, not known sensitivity   85 -1.40  91.9  88.6     9.0
+            corner rule, not known specificity   85 -0.45  99.9  93.1     8.4
+   sensitivity 90% rule, not known sensitivity   85 -2.07  49.0  89.3     4.3
+   sensitivity 90% rule, not known specificity   85 -1.33 100.0  74.4    18.2
+     half preset, four mislabelled sensitivity   85  0.06  99.2  94.5    13.0
+     half preset, four mislabelled specificity   85  0.01  99.8  95.3     8.7
+ noise_width
+         8.0
+         4.0
+        13.6
+         6.9
+         9.7
+         4.9
+         5.7
+         2.8
+        12.5
+         4.3
+         3.4
+         1.8
+        11.0
+         3.1
+         7.3
+         2.8
+         8.6
+         4.4
+         7.0
+         3.4
+         8.0
+         4.0
+         8.0
+         4.0
+         8.0
+         4.0
+         8.0
+         4.0
+         8.3
+         4.1
+         6.3
+         4.8
+         8.4
+         4.0
+         8.1
+         4.0
+         8.0
+         4.0
+         7.9
+         3.9
+         8.0
+         4.0
+         8.3
+         4.2
+         8.3
+         4.2
+         8.0
+         4.1
+         8.3
+         4.2
+         8.4
+         4.1
+
+Rows of 52 that meet the mark. t 50, noise range 50. Above 98%. t 41, noise range 1

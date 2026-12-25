@@ -1,0 +1,17 @@
+"setting","group","part","method","off","error","coverage","width","limit","met","too_wide"
+"flat peak","broken","sensitivity","new",1.18,2.17,99,13.64,85,TRUE,TRUE
+"flat peak","broken","sensitivity","new, noise range",1.18,2.17,92.45,7.92,85,TRUE,FALSE
+"flat peak","broken","specificity","new",0.37,1.04,100,14.59,85,TRUE,TRUE
+"flat peak","broken","specificity","new, noise range",0.37,1.04,93.75,3.94,85,TRUE,FALSE
+"sharp peak","broken","sensitivity","new",-1.85,2.88,94.65,10.94,85,TRUE,FALSE
+"sharp peak","broken","sensitivity","new, noise range",-1.85,2.88,85.3,8.05,85,TRUE,FALSE
+"sharp peak","broken","specificity","new",-0.5,1.16,99.9,8.58,85,TRUE,TRUE
+"sharp peak","broken","specificity","new, noise range",-0.5,1.16,92.55,4.06,85,TRUE,FALSE
+"small studies better","fits","sensitivity","new",-0.14,1.94,98.5,10.94,90,TRUE,TRUE
+"small studies better","fits","sensitivity","new, noise range",-0.14,1.94,96.35,8.02,90,TRUE,FALSE
+"small studies better","fits","specificity","new",0,1.02,100,11,90,TRUE,TRUE
+"small studies better","fits","specificity","new, noise range",0,1.02,95.45,4.02,90,TRUE,FALSE
+"small studies worse","fits","sensitivity","new",0.14,2.09,99.1,12.23,90,TRUE,TRUE
+"small studies worse","fits","sensitivity","new, noise range",0.14,2.09,93.85,8.01,90,TRUE,FALSE
+"small studies worse","fits","specificity","new",-0.05,1.04,99.95,11.37,90,TRUE,TRUE
+"small studies worse","fits","specificity","new, noise range",-0.05,1.04,94.35,4.02,90,TRUE,FALSE

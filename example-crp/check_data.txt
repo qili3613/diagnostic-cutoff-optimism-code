@@ -1,0 +1,9 @@
+pass sensitivity matches the printed value 
+pass specificity matches the printed value 
+pass number sick matches Table 1 
+pass study size matches Table 1 
+pass total 1404 printed 1404
+cutoff of 20 mg/L, 5 studies, 252 women
+sensitivity ours 58.8 48 68.7 printed 59 (47.7 to 69.0)
+specificity ours 82.9 74.4 89.1 printed 83 (74.0 to 89.2)
+own cutoff, 8 studies, median sick 29.5 well 31 

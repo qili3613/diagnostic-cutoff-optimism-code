@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Selection-induced optimism in diagnostic accuracy meta-analysis: asymptotic theory and aggregate-data correction"
+authors:
+  - family-names: Li
+    given-names: Qingbin
+    orcid: "https://orcid.org/0009-0003-7882-1319"
+    affiliation: "University of Sydney"
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/qili3613/diagnostic-cutoff-optimism-code"
+keywords:
+  - diagnostic test accuracy
+  - meta-analysis
+  - optimal cutoff
+  - Youden index
+  - selection bias

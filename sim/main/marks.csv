@@ -1,0 +1,105 @@
+"setting","group","part","method","off","error","coverage","width","limit","met","too_wide"
+"base","fits","sensitivity","new",0.1,2.03,98.45,11.58,90,TRUE,TRUE
+"base","fits","sensitivity","new, noise range",0.1,2.03,95.55,7.99,90,TRUE,FALSE
+"base","fits","specificity","new",0.02,1.05,100,11.2,90,TRUE,TRUE
+"base","fits","specificity","new, noise range",0.02,1.05,94.25,4,90,TRUE,FALSE
+"5 studies","fits","sensitivity","new",-0.02,3.48,97.9,24.7,90,TRUE,FALSE
+"5 studies","fits","sensitivity","new, noise range",-0.02,3.48,95.4,13.8,90,TRUE,FALSE
+"5 studies","fits","specificity","new",-0.04,1.77,99.8,23.78,90,TRUE,TRUE
+"5 studies","fits","specificity","new, noise range",-0.04,1.77,94.9,6.86,90,TRUE,FALSE
+"10 studies","fits","sensitivity","new",0.07,2.53,98.55,14.78,90,TRUE,TRUE
+"10 studies","fits","sensitivity","new, noise range",0.07,2.53,94.6,9.8,90,TRUE,FALSE
+"10 studies","fits","specificity","new",-0.02,1.26,99.9,14.26,90,TRUE,TRUE
+"10 studies","fits","specificity","new, noise range",-0.02,1.26,94.15,4.91,90,TRUE,FALSE
+"30 studies","fits","sensitivity","new",0,1.46,98.8,7.9,90,TRUE,TRUE
+"30 studies","fits","sensitivity","new, noise range",0,1.46,94.75,5.67,90,TRUE,FALSE
+"30 studies","fits","specificity","new",-0.01,0.71,100,7.61,90,TRUE,TRUE
+"30 studies","fits","specificity","new, noise range",-0.01,0.71,94.75,2.84,90,TRUE,FALSE
+"few cases","fits","sensitivity","new",-0.08,3.12,95.8,14.28,90,TRUE,FALSE
+"few cases","fits","sensitivity","new, noise range",-0.08,3.12,95.65,12.46,90,TRUE,FALSE
+"few cases","fits","specificity","new",0.02,1.08,99.95,13.65,90,TRUE,TRUE
+"few cases","fits","specificity","new, noise range",0.02,1.08,95.6,4.34,90,TRUE,FALSE
+"large studies","fits","sensitivity","new",-0.01,0.86,100,7.88,90,TRUE,TRUE
+"large studies","fits","sensitivity","new, noise range",-0.01,0.86,95.25,3.41,90,TRUE,FALSE
+"large studies","fits","specificity","new",0.01,0.47,100,7.79,90,TRUE,TRUE
+"large studies","fits","specificity","new, noise range",0.01,0.47,94,1.84,90,TRUE,FALSE
+"few sick, many well","fits","sensitivity","new",-0.05,2.75,97.65,13.43,90,TRUE,FALSE
+"few sick, many well","fits","sensitivity","new, noise range",-0.05,2.75,96,11.01,90,TRUE,FALSE
+"few sick, many well","fits","specificity","new",0.01,0.77,100,12.49,90,TRUE,TRUE
+"few sick, many well","fits","specificity","new, noise range",0.01,0.77,96.15,3.11,90,TRUE,FALSE
+"very mixed sizes","fits","sensitivity","new",0.05,1.81,99.05,10.75,90,TRUE,TRUE
+"very mixed sizes","fits","sensitivity","new, noise range",0.05,1.81,95.45,7.27,90,TRUE,FALSE
+"very mixed sizes","fits","specificity","new",0.02,0.72,100,10.34,90,TRUE,TRUE
+"very mixed sizes","fits","specificity","new, noise range",0.02,0.72,95.05,2.82,90,TRUE,FALSE
+"weak test","fits","sensitivity","new",0,2.15,99.8,16.06,90,TRUE,TRUE
+"weak test","fits","sensitivity","new, noise range",0,2.15,95.15,8.59,90,TRUE,FALSE
+"weak test","fits","specificity","new",0.01,1.12,100,15.71,90,TRUE,TRUE
+"weak test","fits","specificity","new, noise range",0.01,1.12,94.95,4.41,90,TRUE,FALSE
+"strong test","fits","sensitivity","new",-0.01,1.82,96.4,8.43,90,TRUE,FALSE
+"strong test","fits","sensitivity","new, noise range",-0.01,1.82,94.25,6.97,90,TRUE,FALSE
+"strong test","fits","specificity","new",0.01,0.87,99.95,7.9,90,TRUE,TRUE
+"strong test","fits","specificity","new, noise range",0.01,0.87,94.7,3.4,90,TRUE,FALSE
+"no spread","fits","sensitivity","new",-0.03,2.05,98.15,10.46,90,TRUE,TRUE
+"no spread","fits","sensitivity","new, noise range",-0.03,2.05,94.75,7.96,90,TRUE,FALSE
+"no spread","fits","specificity","new",-0.05,1.02,99.95,9.78,90,TRUE,TRUE
+"no spread","fits","specificity","new, noise range",-0.05,1.02,94.95,4,90,TRUE,FALSE
+"wide spread","fits","sensitivity","new",-0.01,2,99.45,14.55,90,TRUE,TRUE
+"wide spread","fits","sensitivity","new, noise range",-0.01,2,95.6,8.03,90,TRUE,FALSE
+"wide spread","fits","specificity","new",0.02,0.95,100,14.18,90,TRUE,TRUE
+"wide spread","fits","specificity","new, noise range",0.02,0.95,97,4.02,90,TRUE,FALSE
+"score 0 to 12","fits","sensitivity","new",-0.01,1.98,99.1,12.12,90,TRUE,TRUE
+"score 0 to 12","fits","sensitivity","new, noise range",-0.01,1.98,95.7,8.01,90,TRUE,FALSE
+"score 0 to 12","fits","specificity","new",-0.01,1.04,100,11.68,90,TRUE,TRUE
+"score 0 to 12","fits","specificity","new, noise range",-0.01,1.04,94.55,4.03,90,TRUE,FALSE
+"continuous score","fits","sensitivity","new",0.01,2.05,98.8,11.02,90,TRUE,TRUE
+"continuous score","fits","sensitivity","new, noise range",0.01,2.05,95.25,8.06,90,TRUE,FALSE
+"continuous score","fits","specificity","new",-0.01,1.02,99.95,10.58,90,TRUE,TRUE
+"continuous score","fits","specificity","new, noise range",-0.01,1.02,94.25,3.98,90,TRUE,FALSE
+"corner rule, known","fits","sensitivity","new",0.02,2.14,94.45,8.92,90,TRUE,FALSE
+"corner rule, known","fits","sensitivity","new, noise range",0.02,2.14,94.8,8.33,90,TRUE,FALSE
+"corner rule, known","fits","specificity","new",-0.03,1.03,99.85,8.41,90,TRUE,TRUE
+"corner rule, known","fits","specificity","new, noise range",-0.03,1.03,95.1,4.05,90,TRUE,FALSE
+"sensitivity 90% rule, known","fits","sensitivity","new",-0.06,1.66,73.7,3.67,90,FALSE,FALSE
+"sensitivity 90% rule, known","fits","sensitivity","new, noise range",-0.06,1.66,93.9,6.25,90,TRUE,FALSE
+"sensitivity 90% rule, known","fits","specificity","new",-0.01,1.21,100,18.27,90,TRUE,TRUE
+"sensitivity 90% rule, known","fits","specificity","new, noise range",-0.01,1.21,94.85,4.82,90,TRUE,FALSE
+"half preset","fits","sensitivity","new",0,2.14,98.6,12.62,90,TRUE,TRUE
+"half preset","fits","sensitivity","new, noise range",0,2.14,94.7,8.4,90,TRUE,FALSE
+"half preset","fits","specificity","new",-0.02,1,99.8,8.72,90,TRUE,TRUE
+"half preset","fits","specificity","new, noise range",-0.02,1,95.05,4.04,90,TRUE,FALSE
+"big studies preset","fits","sensitivity","new",0.03,2.09,98.85,12.3,90,TRUE,TRUE
+"big studies preset","fits","sensitivity","new, noise range",0.03,2.09,94.9,8.1,90,TRUE,FALSE
+"big studies preset","fits","specificity","new",0.01,1.01,99.9,9.19,90,TRUE,TRUE
+"big studies preset","fits","specificity","new, noise range",0.01,1.01,95,4.03,90,TRUE,FALSE
+"five cutoffs printed","fits","sensitivity","new",0.07,2.02,98.6,11.46,90,TRUE,TRUE
+"five cutoffs printed","fits","sensitivity","new, noise range",0.07,2.02,95.25,7.97,90,TRUE,FALSE
+"five cutoffs printed","fits","specificity","new",0.05,1.03,100,11.14,90,TRUE,TRUE
+"five cutoffs printed","fits","specificity","new, noise range",0.05,1.03,94.85,4,90,TRUE,FALSE
+"continuous, scale assumed wrongly","broken","sensitivity","new",1.95,2.78,91.85,10.96,85,TRUE,FALSE
+"continuous, scale assumed wrongly","broken","sensitivity","new, noise range",1.95,2.78,84,7.85,85,FALSE,FALSE
+"continuous, scale assumed wrongly","broken","specificity","new",0.56,1.15,99.95,10.56,85,TRUE,TRUE
+"continuous, scale assumed wrongly","broken","specificity","new, noise range",0.56,1.15,91.3,3.91,85,TRUE,FALSE
+"skewed curves","broken","sensitivity","new",0.01,1.92,97.7,10.42,85,TRUE,FALSE
+"skewed curves","broken","sensitivity","new, noise range",0.01,1.92,96.1,7.99,85,TRUE,FALSE
+"skewed curves","broken","specificity","new",-0.03,1.1,99.85,10.85,85,TRUE,TRUE
+"skewed curves","broken","specificity","new, noise range",-0.03,1.1,94.1,4.01,85,TRUE,FALSE
+"unequal spread of scores","broken","sensitivity","new",0.13,2.28,99.2,13.83,85,TRUE,TRUE
+"unequal spread of scores","broken","sensitivity","new, noise range",0.13,2.28,93.6,8.29,85,TRUE,FALSE
+"unequal spread of scores","broken","specificity","new",-0.05,0.96,100,10.61,85,TRUE,TRUE
+"unequal spread of scores","broken","specificity","new, noise range",-0.05,0.96,97.3,4.21,85,TRUE,FALSE
+"two humps","broken","sensitivity","new",0.69,2.31,99.6,15.58,85,TRUE,TRUE
+"two humps","broken","sensitivity","new, noise range",0.69,2.31,92.75,8.29,85,TRUE,FALSE
+"two humps","broken","specificity","new",0.15,0.98,99.95,12.83,85,TRUE,TRUE
+"two humps","broken","specificity","new, noise range",0.15,0.98,97.25,4.21,85,TRUE,FALSE
+"corner rule, not known","broken","sensitivity","new",-1.45,2.65,91.4,8.99,85,TRUE,FALSE
+"corner rule, not known","broken","sensitivity","new, noise range",-1.45,2.65,87.5,8.02,85,TRUE,FALSE
+"corner rule, not known","broken","specificity","new",-0.42,1.15,99.75,8.35,85,TRUE,TRUE
+"corner rule, not known","broken","specificity","new, noise range",-0.42,1.15,91.7,4.03,85,TRUE,FALSE
+"sensitivity 90% rule, not known","broken","sensitivity","new",-2.07,2.75,48.2,4.28,85,FALSE,FALSE
+"sensitivity 90% rule, not known","broken","sensitivity","new, noise range",-2.07,2.75,89.85,8.35,85,TRUE,FALSE
+"sensitivity 90% rule, not known","broken","specificity","new",-1.32,1.84,100,18.3,85,TRUE,TRUE
+"sensitivity 90% rule, not known","broken","specificity","new, noise range",-1.32,1.84,74.05,4.24,85,FALSE,FALSE
+"half preset, four mislabelled","broken","sensitivity","new",-0.01,2.15,99.25,12.91,85,TRUE,TRUE
+"half preset, four mislabelled","broken","sensitivity","new, noise range",-0.01,2.15,94.8,8.36,85,TRUE,FALSE
+"half preset, four mislabelled","broken","specificity","new",0,1.03,99.85,8.63,85,TRUE,TRUE
+"half preset, four mislabelled","broken","specificity","new, noise range",0,1.03,95.45,4.04,85,TRUE,FALSE

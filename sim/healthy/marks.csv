@@ -1,0 +1,9 @@
+"setting","group","part","method","off","error","coverage","width","limit","met","too_wide"
+"lower healthy scores","broken","sensitivity","new",-0.49,2.08,98.95,11.81,85,TRUE,TRUE
+"lower healthy scores","broken","sensitivity","new, noise range",-0.49,2.08,95.05,8.04,85,TRUE,FALSE
+"lower healthy scores","broken","specificity","new",-0.1,1.05,100,11.21,85,TRUE,TRUE
+"lower healthy scores","broken","specificity","new, noise range",-0.1,1.05,94.3,4.02,85,TRUE,FALSE
+"higher healthy scores","broken","sensitivity","new",0.33,2.06,98.3,11.37,85,TRUE,TRUE
+"higher healthy scores","broken","sensitivity","new, noise range",0.33,2.06,95.3,7.95,85,TRUE,FALSE
+"higher healthy scores","broken","specificity","new",0.04,1,100,10.98,85,TRUE,TRUE
+"higher healthy scores","broken","specificity","new, noise range",0.04,1,94.9,3.99,85,TRUE,FALSE

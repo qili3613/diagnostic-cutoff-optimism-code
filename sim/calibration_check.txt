@@ -1,0 +1,75 @@
+Calibration term and limit of the bias, percentage points
+                            term_se term_sp bias_se bias_sp
+base                          0.021   0.001   0.022   0.001
+5 studies                     0.021   0.001   0.022   0.001
+10 studies                    0.021   0.001   0.022   0.001
+30 studies                    0.021   0.001   0.022   0.001
+few cases                     0.007  -0.008   0.007  -0.008
+large studies                 0.009   0.004   0.009   0.004
+few sick, many well           0.034   0.000   0.037   0.000
+very mixed sizes              0.028   0.004   0.030   0.005
+weak test                     0.058   0.013   0.062   0.014
+strong test                   0.007   0.001   0.008   0.001
+no spread                     0.018  -0.001   0.019   0.000
+wide spread                   0.064   0.009   0.067   0.010
+score 0 to 12                 0.018  -0.003   0.019  -0.003
+continuous score              0.013  -0.008   0.013  -0.008
+corner rule, known            0.021   0.003   0.021   0.003
+sensitivity 90% rule, known  -0.003   0.001  -0.003   0.001
+half preset                   0.032   0.007   0.033   0.007
+big studies preset            0.043   0.009   0.045   0.009
+five cutoffs printed          0.021   0.001   0.022   0.001
+mixed rules, known           -0.030  -0.012  -0.031  -0.013
+small studies better         -0.127   0.016  -0.133   0.014
+small studies worse           0.163  -0.013   0.171  -0.011
+largest term 0.163109 largest bias 0.1708421 
+
+Simulated bias against the limit, 44 results: largest gap 2.2 standard errors, 2 above 2
+
+Model-based standard error divided by the observed one, 44 results
+sensitivity 90% rule, known.sensitivity                        base.specificity 
+                                  0.966                                   0.976 
+                strong test.sensitivity         small studies worse.specificity 
+                                  0.984                                   0.985 
+        small studies worse.sensitivity               score 0 to 12.specificity 
+                                  0.985                                   0.991 
+                 30 studies.sensitivity          big studies preset.sensitivity 
+                                  0.991                                   0.991 
+              large studies.specificity        five cutoffs printed.specificity 
+                                  0.993                                   0.994 
+                 10 studies.sensitivity                  10 studies.specificity 
+                                  0.995                                   0.996 
+         corner rule, known.sensitivity                   no spread.sensitivity 
+                                  0.997                                   0.997 
+                strong test.specificity                   5 studies.specificity 
+                                  1.000                                   1.001 
+           very mixed sizes.specificity            continuous score.specificity 
+                                  1.001                                   1.002 
+                  no spread.specificity                   weak test.specificity 
+                                  1.004                                   1.005 
+         corner rule, known.specificity                 half preset.sensitivity 
+                                  1.005                                   1.005 
+         mixed rules, known.sensitivity            continuous score.sensitivity 
+                                  1.005                                   1.006 
+                       base.sensitivity        small studies better.specificity 
+                                  1.008                                   1.008 
+              large studies.sensitivity        five cutoffs printed.sensitivity 
+                                  1.010                                   1.013 
+         big studies preset.specificity sensitivity 90% rule, known.specificity 
+                                  1.017                                   1.017 
+                  few cases.sensitivity                  30 studies.specificity 
+                                  1.018                                   1.021 
+                  weak test.sensitivity         few sick, many well.sensitivity 
+                                  1.022                                   1.024 
+                  5 studies.sensitivity                 wide spread.sensitivity 
+                                  1.025                                   1.026 
+                  few cases.specificity            very mixed sizes.sensitivity 
+                                  1.028                                   1.033 
+        few sick, many well.specificity                 half preset.specificity 
+                                  1.035                                   1.035 
+              score 0 to 12.sensitivity          mixed rules, known.specificity 
+                                  1.036                                   1.039 
+       small studies better.sensitivity                 wide spread.specificity 
+                                  1.060                                   1.079 
+
+Matrix A against the change in the estimate, 500 reviews: median gap 5.7e-11, 95% below 1.1e-10
