@@ -3,8 +3,8 @@ Step 1. Best cutoff 8 or higher, sensitivity 80.4, specificity 82.0
 Gaps against 8 or higher, in points, then the share of the excess at the cutoff used
   100 people. Ours  6.80 and  0.81, printed  6.4 and  0.6, standard errors apart  1.1 and  0.7. Excess 10.63 and 0.74, share 93.5%
   200 people. Ours  4.37 and  0.09, printed  4.9 and -0.3, standard errors apart -1.7 and  1.5. Excess 6.15 and 0.58, share 91.3%
-  500 people. Ours  2.33 and -0.21, printed  2.2 and  0.0, standard errors apart  0.6 and -1.2. Excess 3.07 and 0.33, share 90.4%
- 1000 people. Ours  1.69 and -0.39, printed  1.8 and -0.6, standard errors apart -0.7 and  1.2. Excess 1.92 and 0.24, share 88.8%
+  500 people. Ours  2.33 and -0.21, printed  2.2 and  0.0, standard errors apart  0.6 and -1.1. Excess 3.07 and 0.33, share 90.4%
+ 1000 people. Ours  1.69 and -0.39, printed  1.8 and -0.6, standard errors apart -0.7 and  1.1. Excess 1.92 and 0.24, share 88.8%
 
 Step 3, one population
                        method        part failed truth  off error coverage

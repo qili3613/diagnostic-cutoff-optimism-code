@@ -52,6 +52,7 @@ The main simulation takes about 8 minutes on 10 cores. A setting that already ha
 | `sim/fixed_point.R`, `sim/table_check.R` | The solution of equation 19, in the simulations and the examples | Section S1.9 |
 | `sim/calibration_check.R` | The approximation in equation 22 | Section S1.10 |
 | `sim/target_noise.R` | The random part of the target in the standard error | Section S1.10 |
+| `sim/gain_share.py` | The two parts of the optimism, and an exact check of the sign of each expected error | Sections S1.2 and S1.12 |
 | `sim/preset_all.R` | Uncorrected methods when every study presets or selects its cutoff | Section S2.4 |
 | `sim/check.R` | Tests of each function against known answers | |
 | `proof_check.py`, `proof_corner.py`, `proof_weights.py`, `discrete_check.py` | Numerical checks of the theory | Section S1 |
@@ -68,6 +69,8 @@ The output of each script is stored next to it as a text file with the same name
 In the stored results the method `new, noise range` is the corrected estimate with the model-based interval, and `new` is the same estimate with the t interval. `equal weights, no correction` is the uncorrected average. The column `off` is the bias and `error` the root mean squared error, both in percentage points.
 
 ## Changes
+
+Version 1.0.2 adds `sim/gain_share.py`. It also corrects the standard error used in one check of the PHQ-9 example, which changes two printed distances by 0.1. The method and all other results are the same as in version 1.0.1.
 
 Version 1.0.1 changes two additional analyses of the C-reactive protein example, as the published tables rule out the earlier assumptions. The 90% sensitivity rule is applied only to the study that reports such a sensitivity, and a study with a Youden index below zero is not treated as having maximised it. The scripts `sim/target_noise.R` and `sim/preset_all.R` are new. The method and all other results are the same as in version 1.0.0.
 

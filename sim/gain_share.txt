@@ -1,0 +1,5 @@
+   500 people in each group, 104000 studies: gain 74.6% of the total, standard error 0.07
+ 50000 people in each group, 20000 studies: gain 74.8% of the total, standard error 0.16
+Smallest expected error in 400 discrete cases, Youden: -1.8e-16
+Smallest expected error in 400 discrete cases, weight 0.8 on sensitivity: -1.8e-16
+Smallest expected error in 400 discrete cases, nearest corner: -1.8e-16

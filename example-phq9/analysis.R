@@ -30,7 +30,7 @@ for (r in seq_len(nrow(printed))) {
     c(q$tp / n1, q$tn / (n - n1), q$true_se, q$true_sp, n1)
   }, n))
   gap <- 100 * (colMeans(z[, 1:2]) - c(1 - f$F1[8], f$F0[8]))
-  own <- 100 * apply(z[, 1:2] - z[, 3:4], 2, sd) / sqrt(nrow(z))
+  own <- 100 * apply(z[, 1:2], 2, sd) / sqrt(nrow(z))
   far <- (gap - unlist(printed[r, c("se", "sp")])) / sqrt(unlist(printed[r, c("se_err", "sp_err")])^2 + own^2)
   e <- 100 * colMeans(z[, 1:2] - z[, 3:4])
   cat(sprintf(
