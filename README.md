@@ -51,6 +51,8 @@ The main simulation takes about 8 minutes on 10 cores. A setting that already ha
 | `sim/threshold_models.R` | Forms of the threshold model compared before the main run | |
 | `sim/fixed_point.R`, `sim/table_check.R` | The solution of equation 19, in the simulations and the examples | Section S1.9 |
 | `sim/calibration_check.R` | The approximation in equation 22 | Section S1.10 |
+| `sim/target_noise.R` | The random part of the target in the standard error | Section S1.10 |
+| `sim/preset_all.R` | Uncorrected methods when every study presets or selects its cutoff | Section S2.4 |
 | `sim/check.R` | Tests of each function against known answers | |
 | `proof_check.py`, `proof_corner.py`, `proof_weights.py`, `discrete_check.py` | Numerical checks of the theory | Section S1 |
 | `example-phq9/analysis.R` | PHQ-9 example | Section 6 |
@@ -64,6 +66,10 @@ The output of each script is stored next to it as a text file with the same name
 ## Names used in the code
 
 In the stored results the method `new, noise range` is the corrected estimate with the model-based interval, and `new` is the same estimate with the t interval. `equal weights, no correction` is the uncorrected average. The column `off` is the bias and `error` the root mean squared error, both in percentage points.
+
+## Changes
+
+Version 1.0.1 changes two additional analyses of the C-reactive protein example, as the published tables rule out the earlier assumptions. The 90% sensitivity rule is applied only to the study that reports such a sensitivity, and a study with a Youden index below zero is not treated as having maximised it. The scripts `sim/target_noise.R` and `sim/preset_all.R` are new. The method and all other results are the same as in version 1.0.0.
 
 ## Licence
 

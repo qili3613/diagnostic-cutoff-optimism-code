@@ -31,7 +31,9 @@ cl <- parallel::makeCluster(workers)
 invisible(parallel::clusterCall(cl, function(f) source(f), file.path(code, "core.R")))
 best <- tables("best sum", rep(TRUE, nrow(x)))
 corner <- tables("corner", own)
-sens <- tables("sens 90", own)
+high <- own & se >= 0.9
+sens <- best
+sens[high] <- tables("sens 90", high)[high]
 parallel::stopCluster(cl)
 
 cat("Percent, with 95% range\n", sprintf("%-44s %-24s   %s", "", "sensitivity", "specificity"), "\n", sep = "")
@@ -41,8 +43,8 @@ line("Bivariate model, all 17", bivariate(x$tp, n1, x$tn, n0))
 line("Bivariate model, nine preset", with(x[!own, ], bivariate(tp, tp + fn, tn, tn + fp)))
 line("Summary curve 2010", ruecker(x$tp, n1, x$tn, n0))
 new("1 Nearest the corner", corner, own)
-new("2 Sensitivity at least 90%", sens, own)
-new("3 All 17 picked", best, rep(TRUE, nrow(x)))
+new(sprintf("2 Sensitivity at least 90%% in %d, Youden rest", sum(high)), sens, own)
+new(sprintf("3 All with J of at least 0 picked, %d", sum(se + sp >= 1)), best, se + sp >= 1)
 
 cat("\nCorrection in each study, points, and the chance of a sum this low under the rule\n")
 J <- mean(se + sp - 1 - rowSums(e))

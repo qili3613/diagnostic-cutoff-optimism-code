@@ -6,5 +6,5 @@
   "license": "MIT",
   "access_right": "open",
   "keywords": ["diagnostic test accuracy", "meta-analysis", "optimal cutoff", "Youden index", "selection bias"],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

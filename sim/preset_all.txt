@@ -1,0 +1,2 @@
+preset   cutoffs, 12150 reviews  bivariate 1.02 and 0.03  uncorrected average -0.02 and 0.00  largest Monte Carlo error 0.02
+selected cutoffs, 12150 reviews  bivariate 5.01 and 2.62  uncorrected average 4.73 and 1.18  largest Monte Carlo error 0.02

@@ -7,8 +7,8 @@ Bivariate model, all 17                       64.7 ( 53.3 to  74.6)    70.9 ( 60
 Bivariate model, nine preset                  65.3 ( 46.5 to  80.3)    73.2 ( 56.6 to  85.2)
 Summary curve 2010                            59.9 (   NA to    NA)    63.8 (   NA to    NA)
 1 Nearest the corner                          60.4 ( 54.8 to  66.0)    67.1 ( 62.8 to  71.5)
-2 Sensitivity at least 90%                    61.4 ( 56.3 to  66.5)    68.6 ( 64.3 to  73.0)
-3 All 17 picked                               54.2 ( 49.6 to  58.8)    62.9 ( 59.0 to  66.8)
+2 Sensitivity at least 90% in 1, Youden rest  59.9 ( 54.4 to  65.3)    66.7 ( 62.4 to  71.0)
+3 All with J of at least 0 picked, 16         54.7 ( 50.1 to  59.4)    63.3 ( 59.4 to  67.3)
 
 Correction in each study, points, and the chance of a sum this low under the rule
         study sum_above_chance   se  sp chance
